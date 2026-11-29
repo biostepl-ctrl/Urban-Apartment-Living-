@@ -102,7 +102,22 @@
     {
         "path": "/authors/kevin-h-wilson/index.html",
         "type": "file",
-        "md5": "968c65ed8000366a718649b40cb751f4"
+        "md5": "d10953b16faf5ab801fdd492d619cae2"
+    },
+    {
+        "path": "authors/kevin-h-wilson/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/kevin-h-wilson/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/kevin-h-wilson/page/2/index.html",
+        "type": "file",
+        "md5": "8fcad48440aa930cdd3ed2ab65f7b6c8"
     },
     {
         "path": "contact-us",
@@ -115,6 +130,16 @@
         "md5": "df61164d81c2112f67098e8be6a9fdd8"
     },
     {
+        "path": "creating-a-beautiful-and-functional-open-living-space",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creating-a-beautiful-and-functional-open-living-space/index.html",
+        "type": "file",
+        "md5": "64797070758907b6e1f8cf557f3b938c"
+    },
+    {
         "path": "creating-flexible-and-practical-spaces-for-modern-living",
         "type": "directory",
         "md5": false
@@ -122,7 +147,7 @@
     {
         "path": "/creating-flexible-and-practical-spaces-for-modern-living/index.html",
         "type": "file",
-        "md5": "3442dd2d0b325229f07f39b9a1b0e743"
+        "md5": "6e3b9c3aa29179084c2a028e95b283c2"
     },
     {
         "path": "creating-modern-urban-interiors-with-simplicity-and-style",
@@ -132,7 +157,17 @@
     {
         "path": "/creating-modern-urban-interiors-with-simplicity-and-style/index.html",
         "type": "file",
-        "md5": "bc0cb5c0ab085b9a87e848c2b6adf208"
+        "md5": "f20bd72beabc220532a6c0bb065d559c"
+    },
+    {
+        "path": "creative-storage-ideas-for-a-more-organized-and-functional-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/creative-storage-ideas-for-a-more-organized-and-functional-home/index.html",
+        "type": "file",
+        "md5": "15b92718875ba12b0ab8771d1a0420fc"
     },
     {
         "path": "creative-storage-ideas-for-modern-and-organized-homes",
@@ -142,7 +177,7 @@
     {
         "path": "/creative-storage-ideas-for-modern-and-organized-homes/index.html",
         "type": "file",
-        "md5": "096db35c49c29d7c69a85c61708714d1"
+        "md5": "7338cc31df6848cb5e57a760453aa359"
     },
     {
         "path": "creative-ways-to-define-spaces-in-modern-homes",
@@ -162,7 +197,7 @@
     {
         "path": "/designing-beautiful-and-practical-multi-functional-living-spaces/index.html",
         "type": "file",
-        "md5": "0e4b0f75d0b16b24f51d6dfc207fcfb2"
+        "md5": "99628bd54945e625682281f790a5145a"
     },
     {
         "path": "elegant-interior-design-ideas-for-modern-and-sophisticated-homes",
@@ -172,22 +207,22 @@
     {
         "path": "/elegant-interior-design-ideas-for-modern-and-sophisticated-homes/index.html",
         "type": "file",
-        "md5": "1be3f6531d64da33b08a9c0f727c535f"
+        "md5": "5bca7bdd6f7d376cdcf962c7dd95984f"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "ff4b406c70603d504e3dea50b981bceb"
+        "md5": "a2eb4a81722ab355936be88295dd5234"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "f8730c624a480f3daee9ce10235348fa"
+        "md5": "2789838ee8196049514d85dd659a5957"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "fc3dcdeb80312483d7eb4f3a9aaab828"
+        "md5": "acd315f8f6c87cadec700cbb8cfb894d"
     },
     {
         "path": "media",
@@ -565,6 +600,226 @@
         "md5": "3ed030b09f336ef3496a47b253a221de"
     },
     {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T002046.170.jpg",
+        "type": "file",
+        "md5": "2bec77f89f88bbee074fa290174114a3"
+    },
+    {
+        "path": "/media/posts/18/images-2026-11-30T002051.193.jpg",
+        "type": "file",
+        "md5": "c7caf557fae2387f4567cc2565f5d782"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002046.170-lg.jpg",
+        "type": "file",
+        "md5": "1999d285c8f597ca640f2db8c95d9eb6"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002046.170-md.jpg",
+        "type": "file",
+        "md5": "1999d285c8f597ca640f2db8c95d9eb6"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002046.170-sm.jpg",
+        "type": "file",
+        "md5": "9791812833322622894454bc1f41660e"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002046.170-xs.jpg",
+        "type": "file",
+        "md5": "be6d86a0d5986c8dca5c5af3f21ea47b"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002051.193-md.jpg",
+        "type": "file",
+        "md5": "4b72773d31e20fa472a05347e0efe71a"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002051.193-sm.jpg",
+        "type": "file",
+        "md5": "d170510cbf5d6555134820cf38171910"
+    },
+    {
+        "path": "/media/posts/18/responsive/images-2026-11-30T002051.193-xs.jpg",
+        "type": "file",
+        "md5": "6ba9ef4e30e0cd029e783ea7c78ebeac"
+    },
+    {
+        "path": "media/posts/19",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/images-2026-11-30T002400.925.jpg",
+        "type": "file",
+        "md5": "05aa600b908706b941b316efd3b57f88"
+    },
+    {
+        "path": "/media/posts/19/images-2026-11-30T002404.867.jpg",
+        "type": "file",
+        "md5": "64c852391a44bce80ea33887047a31e9"
+    },
+    {
+        "path": "media/posts/19/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002400.925-lg.jpg",
+        "type": "file",
+        "md5": "6986b4e76f5ba632ce1f3ea96968abb9"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002400.925-md.jpg",
+        "type": "file",
+        "md5": "6986b4e76f5ba632ce1f3ea96968abb9"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002400.925-sm.jpg",
+        "type": "file",
+        "md5": "7dabf5f19826ef5105f2ae889962cc48"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002400.925-xs.jpg",
+        "type": "file",
+        "md5": "bd7ec761d64d09a010a3f7ade55681fa"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002404.867-md.jpg",
+        "type": "file",
+        "md5": "932ad8446f84f8983390239218881859"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002404.867-sm.jpg",
+        "type": "file",
+        "md5": "3e0c0db4859a2974fa9df4fdd889641e"
+    },
+    {
+        "path": "/media/posts/19/responsive/images-2026-11-30T002404.867-xs.jpg",
+        "type": "file",
+        "md5": "129c4fa07b21d6919f15a1e2d17660f5"
+    },
+    {
+        "path": "media/posts/20",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/images-2026-11-30T002833.210.jpg",
+        "type": "file",
+        "md5": "3afe1f767ae151aa83ac1fea7b15e986"
+    },
+    {
+        "path": "/media/posts/20/images-2026-11-30T002837.963.jpg",
+        "type": "file",
+        "md5": "8ad92c3e1467d229e585a8393dd7778d"
+    },
+    {
+        "path": "media/posts/20/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002833.210-lg.jpg",
+        "type": "file",
+        "md5": "6849ad244d82d5d8edfa472b82821fbb"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002833.210-md.jpg",
+        "type": "file",
+        "md5": "6849ad244d82d5d8edfa472b82821fbb"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002833.210-sm.jpg",
+        "type": "file",
+        "md5": "e01a88dbe5d7bfaac29acdb2bb6ff197"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002833.210-xs.jpg",
+        "type": "file",
+        "md5": "847783cfb43e5a7d2795e4ede4d207b8"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002837.963-md.jpg",
+        "type": "file",
+        "md5": "bbf5ca1fe7f224f50ed2779c1d0ae041"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002837.963-sm.jpg",
+        "type": "file",
+        "md5": "a5ad2909513d351b0419b886429f0d78"
+    },
+    {
+        "path": "/media/posts/20/responsive/images-2026-11-30T002837.963-xs.jpg",
+        "type": "file",
+        "md5": "8eba4ddf65ec6c76c281e96b43195db2"
+    },
+    {
+        "path": "media/posts/21",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/images-2026-11-30T003150.353.jpg",
+        "type": "file",
+        "md5": "fee57b7ad9042894c5cd49d5144b0fa7"
+    },
+    {
+        "path": "/media/posts/21/images-2026-11-30T003201.421.jpg",
+        "type": "file",
+        "md5": "8f90b78d38b224cbe08444daacedacab"
+    },
+    {
+        "path": "media/posts/21/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003150.353-md.jpg",
+        "type": "file",
+        "md5": "122817dabb35e44e871e5c8bd9547c48"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003150.353-sm.jpg",
+        "type": "file",
+        "md5": "122817dabb35e44e871e5c8bd9547c48"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003150.353-xs.jpg",
+        "type": "file",
+        "md5": "75ee1fdf942205ac1e2620de9b9b8592"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003201.421-lg.jpg",
+        "type": "file",
+        "md5": "278a52cb8d1a12f9e9f3b1e29dbd8aa8"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003201.421-md.jpg",
+        "type": "file",
+        "md5": "278a52cb8d1a12f9e9f3b1e29dbd8aa8"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003201.421-sm.jpg",
+        "type": "file",
+        "md5": "8439553ff13068e6e8befc45b24058b7"
+    },
+    {
+        "path": "/media/posts/21/responsive/images-2026-11-30T003201.421-xs.jpg",
+        "type": "file",
+        "md5": "cae6cf21d3e8dec66ab1004a0d4c8086"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -920,6 +1175,16 @@
         "md5": "d8dd4280b2986a03cd6b0326453f91a1"
     },
     {
+        "path": "modern-interior-design-ideas-using-industrial-materials",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/modern-interior-design-ideas-using-industrial-materials/index.html",
+        "type": "file",
+        "md5": "03483bfff7cd0c80e7c65a2364da7993"
+    },
+    {
         "path": "modern-surface-design-ideas-for-stylish-and-contemporary-interiors",
         "type": "directory",
         "md5": false
@@ -927,7 +1192,22 @@
     {
         "path": "/modern-surface-design-ideas-for-stylish-and-contemporary-interiors/index.html",
         "type": "file",
-        "md5": "761963967e5f13f8b1c840acc82c7950"
+        "md5": "cd15c4e35334d3cd22fc0f20d8300a97"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "62ebd63cf4b89adb3dab73c51f4dd591"
     },
     {
         "path": "practical-storage-ideas-for-organized-and-space-efficient-interiors",
@@ -937,7 +1217,7 @@
     {
         "path": "/practical-storage-ideas-for-organized-and-space-efficient-interiors/index.html",
         "type": "file",
-        "md5": "7632cb3bc7092fca5482b5518a0f2193"
+        "md5": "d83e2a4cdd294942554c674142687a4f"
     },
     {
         "path": "privacy-policy",
@@ -957,7 +1237,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "2f707579a59ffb42425cc8b9dc2d1ad6"
+        "md5": "98342d9ec31508b1d98c412c3b4c12ee"
     },
     {
         "path": "sitemap.xsl",
@@ -982,7 +1262,7 @@
     {
         "path": "/smart-interior-design-ideas-for-creating-flexible-and-functional-living-spaces/index.html",
         "type": "file",
-        "md5": "22d391c3f0429a8bf8a406674cd70159"
+        "md5": "72b6f3d2d9e7deeaefc65e0c3801b545"
     },
     {
         "path": "smart-interior-design-ideas-for-flexible-and-practical-homes",
@@ -995,6 +1275,16 @@
         "md5": "76b87676d0c97f29bdc821cf90cc0677"
     },
     {
+        "path": "smart-storage-solutions-for-a-beautiful-and-organized-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/smart-storage-solutions-for-a-beautiful-and-organized-home/index.html",
+        "type": "file",
+        "md5": "3d4dfd1bc19ff328d5126bce1befed38"
+    },
+    {
         "path": "smart-storage-solutions-for-organized-and-stylish-interiors",
         "type": "directory",
         "md5": false
@@ -1002,7 +1292,7 @@
     {
         "path": "/smart-storage-solutions-for-organized-and-stylish-interiors/index.html",
         "type": "file",
-        "md5": "59993841d0a9aabc781919173fc477e1"
+        "md5": "c1384f2a315df3ff766e690085c6a0d1"
     },
     {
         "path": "stylish-space-saving-furniture-for-modern-homes",
@@ -1057,7 +1347,7 @@
     {
         "path": "/tags/exposed-concrete-finishes/index.html",
         "type": "file",
-        "md5": "81e6838ec9b828e36eb51f3a8b58a6d0"
+        "md5": "07d9cd22940f6697ba7c969f8795ddbd"
     },
     {
         "path": "tags/hanging-storage-racks",
@@ -1067,12 +1357,12 @@
     {
         "path": "/tags/hanging-storage-racks/index.html",
         "type": "file",
-        "md5": "ec1e597d491065a3a3395b461231657f"
+        "md5": "bac706cae2c2d86a9ca53f5bc806458f"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "b1e7e24c6dbab42cf9856fe7ee2de1d6"
+        "md5": "3ed5f60dcdc72a83ea4c354e5749cedf"
     },
     {
         "path": "tags/loveseat-bed-units",
@@ -1112,7 +1402,7 @@
     {
         "path": "/tags/open-plan-zoning/index.html",
         "type": "file",
-        "md5": "984e87c477d6c1b47691511f58f22384"
+        "md5": "6deb43409770d5384c10e16c7c0b9949"
     },
     {
         "path": "tags/pull-out-sleeper-couches",
@@ -1142,7 +1432,7 @@
     {
         "path": "/tags/studio-apartment-layouts/index.html",
         "type": "file",
-        "md5": "76ab42be01c8caecbf04afd754619623"
+        "md5": "92a6e21b2d9b740bdcebde2b6b1190c7"
     },
     {
         "path": "tags/tall-bookshelves",
@@ -1162,7 +1452,7 @@
     {
         "path": "/tags/urban-loft-styling/index.html",
         "type": "file",
-        "md5": "2f898edb2795cc9121642fcc41665891"
+        "md5": "5924551ffdc7d55bcce91f1ad8a563ed"
     },
     {
         "path": "tags/vertical-space-utilization",
@@ -1172,7 +1462,7 @@
     {
         "path": "/tags/vertical-space-utilization/index.html",
         "type": "file",
-        "md5": "70c6ede2818c3792e0fe221f46c8b500"
+        "md5": "a2ea96d21b404a0d7c2f97dc0ce796bc"
     },
     {
         "path": "tags/wall-mounted-cabinets",
@@ -1182,7 +1472,7 @@
     {
         "path": "/tags/wall-mounted-cabinets/index.html",
         "type": "file",
-        "md5": "293fb742f97dac9db7830c0492fd1dd5"
+        "md5": "46e3a23af070a39f98e7ab6076452a7d"
     },
     {
         "path": "transform-your-living-space-with-flexible-and-stylish-seating-solutions",
